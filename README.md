@@ -45,7 +45,7 @@
 
 ```bash
 # 克隆仓库
-git clone <your-repository-url>
+git clone git@github.com:deep2code/redis-module.git
 cd redis-module
 
 # 编译模块
@@ -248,7 +248,5 @@ RedisModule_AutoMemory(ctx);
 <div align="center">
 
 **如果这个项目对您有帮助，请给个 ⭐ Star！**
-
-Made with ❤️ by [Your Name]
 
 </div>

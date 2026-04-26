@@ -1,2 +1,5 @@
 .lingma/
 *.rdb
+*.so
+*.a
+*.o
